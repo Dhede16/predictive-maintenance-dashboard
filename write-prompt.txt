@@ -1,0 +1,22 @@
+buatkan saya PRD untuk project ini, saya mau project ini memprediksi apakah mesin tambang akan mengalami kegagalan menggunakan 
+beberapa parameter atau kolom yang ada pada dataset. 
+untuk fitur yang ada adalah user dapat memasukan parameternya dan hasil akan keluar atau user juga dapat mengimport dataset berbentuk 
+csv atau excel untuk diprediksi secara masal
+dan juga ada tempat untu melihat riwayat hasil prediksi 
+
+tech stack : 
+backend : fastApi, Pydantic
+ML dan Data Science : Python, Pandas, Numpy, Scikit Learn, XGBoost & LightGBM, Matplotlib & Seaborn
+database : xampp
+frontend : vue.js, Tailwind CSS, Chart.js
+
+untuk refrensi UI ada pada folder refrence-ui
+dan untuk project dashboard ini tidak perlu login atau ada auth nya
+
+Untuk MVP kita:
+- Training dilakukan secara terpisah dari aplikasi.
+- Model terbaik dipilih berdasarkan evaluasi Recall, Precision, F1-score, dan PR-AUC.
+- Model disimpan sebagai .pkl.
+- FastAPI hanya memuat model yang sudah dilatih.
+- Tidak ada fitur training ulang di dashboard.
+- Tiga model tetap bisa disimpan untuk kebutuhan perbandingan, tetapi aplikasi menggunakan satu model utama yang dipilih.
